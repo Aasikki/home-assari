@@ -1,6 +1,7 @@
 {
   "domain": "neve_assari",
   "name": "Neve Assari",
+  "categories": ["energy"]
   "codeowners": ["@Aasikki"],
   "config_flow": true,
   "dependencies": ["recorder"],
