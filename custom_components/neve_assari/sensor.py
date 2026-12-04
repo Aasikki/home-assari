@@ -57,7 +57,7 @@ class NeveAssariEnergySensor(SensorEntity):
         self._attr_device_info = {
             "identifiers": {(DOMAIN, mp)},
             "name": f"Neve Assari ({mp})",
-            "manufacturer": "Neve Assari",
+            "manufacturer": "Napapiirin Energia ja Vesi Oy",
             "model": "Assari",
         }
 
