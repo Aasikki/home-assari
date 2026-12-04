@@ -22,7 +22,7 @@ Hakee sähkönkulutustiedot Neve Assari -verkkopalvelusta ([assari.neve.fi](http
 
 `Asetukset -> Kojelaudat -> Energia -> Sähköverkko -> Lisää kulutus` ja valitse **Neve Assari electricity consumption**. Tilastot päivittyvät automaattisesti.
 
-## Huomioitavaa
+## Huomautus
 
 Home Assari on epävirallinen, yhteisön tekemä integraatio. Se ei ole millään tavalla yhteydessä Neveen eikä sen tuotteisiin tai palveluihin, eikä Neve tue tai hyväksy sitä.
 
@@ -55,18 +55,11 @@ Fetches electricity consumption data from the Neve Assari web service ([assari.n
 
 `Settings -> Dashboards -> Energy -> Electricity grid -> Add consumption` and choose **Neve Assari electricity consumption**. The statistics update automatically.
 
-## Good to know
-
-Home Assari is an unofficial, community-made integration. It is not affiliated with Neve in any way, and Neve does not support or endorse it.
-
-- The integration uses Assari's internal web API, which Neve does not document. The API can change without notice, and the integration may stop working when it does.
-- Kulutustiedot päivittyvät neven palveluun ja täten myös Home Assistanttiin viiveellä.
-- Consumption data updates to Neve's service, and consequently to Home Assistant, with a delay.
-- Your email address and password are stored in the Home Assistant config entry.
-- This is not an official product. Use it at your own risk.
-
-<br>
-
 ## Disclaimer
 
-Home Assari is not affiliated with, endorsed by, or supported by Neve. "Neve" and "Assari" are used only to describe the service this integration connects to.
+Home Assari is not affiliated with, endorsed by, or supported by Neve. The "Neve" and "Assari" names and logos belong to their respective owners and are used solely to identify the service this integration connects to.
+
+- The integration uses Assari's internal web API, which Neve does not document. The API can change without notice, and the integration may stop working when it does.
+- Consumption data updates to Neve's service—and consequently to Home Assistant—with a delay.
+- Your email address and password are stored in the Home Assistant config entry.
+- This is not an official product. Use it at your own risk.
