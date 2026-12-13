@@ -70,11 +70,22 @@ async def _async_import_hourly(
             chunk_start = chunk_end + timedelta(days=1)
 
     entries: list[tuple[datetime, dict[str, Any]]] = []
+    misaligned_timestamps: list[datetime] = []
     for part in raw:
         for entry in part:
             ts = dt_util.parse_datetime(entry.get("ts", ""))
             if ts is not None:
+                if ts.minute or ts.second or ts.microsecond:
+                    misaligned_timestamps.append(ts)
+                    ts = ts.replace(minute=0, second=0, microsecond=0)
                 entries.append((ts, entry))
+    if misaligned_timestamps:
+        _LOGGER.warning(
+            "Hourly usage API returned %d non-hourly timestamps; rounded down to "
+            "the hour (first: %s)",
+            len(misaligned_timestamps),
+            misaligned_timestamps[0].isoformat(),
+        )
     entries.sort(key=lambda item: item[0])
     running_sum: float = state["sum"]
     daily: dict[str, Any] | None = state["daily"]
