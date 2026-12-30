@@ -17,10 +17,12 @@ Hakee sähkönkulutustiedot Neve Assari -verkkopalvelusta ([assari.neve.fi](http
 
 ## Asennus
 
-1. Lisää repositorio HACS:iin: `HACS -> ⋮ -> Custom repositories`, osoite `https://github.com/Aasikki/home-assari`, tyyppi **Integration**. Lataa integraatio HACS:sta ja käynnistä Home Assistant uudelleen.
-2. Ota integraatio käyttöön: `Asetukset -> Laitteet ja palvelut -> Lisää integraatio -> Neve Assari`.
-3. Kirjaudu sähköpostiosoitteella ja salasanalla, jotka ovat samat kuin Assari-verkkopalvelussa.
-4. Valitse mittauspiste pudotusvalikosta. Osoite näkyy samassa muodossa kuin Assarissa.
+1. Mene `Asetukset` > `Marketplace`.
+2. Valitse oikeasta yläkulmasta `Lisää linkistä`.
+3. Lisää `GitHub-linkki` kohtaan tämän repositorion osoite: `https://github.com/Aasikki/home-assari`
+4. Valitse `Lisää`.
+
+Repositorio ilmestyy tämän jälkeen listaan. Valitse repositorio listasta avataksesi sen sivun, ja asenna se.
 
 ## Energia-kojelauta
 
@@ -50,10 +52,12 @@ Fetches electricity consumption data from the Neve Assari web service ([assari.n
 
 ## Installation
 
-1. Add the repository to HACS: `HACS -> ⋮ -> Custom repositories`, URL `https://github.com/Aasikki/home-assari`, type **Integration**. Download the integration from HACS and restart Home Assistant.
-2. Set up the integration: `Settings -> Devices & services -> Add integration -> Neve Assari`.
-3. Log in with the same email address and password you use on the Assari website.
-4. Choose your metering point from the dropdown. The address is shown in the same format as on Assari.
+1. Go to `Settings` > `Marketplace`.
+2. In the upper-right corner, select `Add from link`.
+3. Under `GitHub link`, enter the address of this repository: `https://github.com/Aasikki/home-assari`
+4. Select `Add`.
+
+The repository then appears in the list. Select the repository to open its page, then install it.
 
 ## Energy dashboard
 
