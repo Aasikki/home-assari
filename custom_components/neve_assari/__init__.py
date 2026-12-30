@@ -164,7 +164,11 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     async def async_scheduled_update(_now: datetime) -> None:
         try:
             await _async_import_hourly(hass, client, store, metadata, state, dt_util.now())
-        except (InvalidAuth, CannotConnect) as err:
+        except InvalidAuth as err:
+            _LOGGER.warning("Neve Assari authentication failed: %s", err)
+            entry.async_start_reauth(hass)
+            return
+        except CannotConnect as err:
             _LOGGER.warning("Neve Assari update failed, will retry: %s", err)
             return
         async_dispatcher_send(hass, SIGNAL_UPDATED, entry.entry_id)

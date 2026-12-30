@@ -16,6 +16,13 @@
         "data": {
           "metering_point": "Mittauspiste"
         }
+      },
+      "reauth_confirm": {
+        "title": "Päivitä Neve Assari -salasanasi",
+        "description": "Anna Assari-tilisi uusi salasana.",
+        "data": {
+          "password": "Salasana"
+        }
       }
     },
     "error": {
@@ -25,7 +32,8 @@
       "unknown": "Odottamaton virhe. Katso tarkemmat tiedot Home Assistantin lokista."
     },
     "abort": {
-      "already_configured": "Tämä mittauspiste on jo lisätty."
+      "already_configured": "Tämä mittauspiste on jo lisätty.",
+      "reauth_successful": "Salasanasi on päivitetty."
     }
   },
   "entity": {
