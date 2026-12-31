@@ -49,7 +49,7 @@ class NeveAssariEnergySensor(SensorEntity):
         if daily:
             self._attr_translation_key = "today_consumption"
             self._attr_unique_id = f"{mp}_today_kwh"
-            self._attr_state_class = SensorStateClass.TOTAL
+            self._attr_state_class = SensorStateClass.TOTAL_INCREASING
         else:
             self._attr_translation_key = "total_consumption"
             self._attr_unique_id = f"{mp}_total_kwh"
